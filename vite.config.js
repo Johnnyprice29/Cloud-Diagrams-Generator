@@ -8,14 +8,6 @@ export default defineConfig({
   },
   build: {
     target: 'esnext',
-    outDir: 'dist',
-    rollupOptions: {
-      output: {
-        manualChunks: {
-          'gemini': ['@google/genai'],
-          'export': ['html-to-image'],
-        },
-      },
-    },
+    outDir: 'dist'
   },
 });
