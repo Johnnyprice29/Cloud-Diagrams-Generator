@@ -1,0 +1,52 @@
+[
+  {
+    "id": "test_1",
+    "provider": "aws",
+    "prompt": "A simple 3-tier web architecture with an ALB in a public subnet routing traffic to an Auto Scaling Group of EC2 instances in a private subnet. The EC2 instances connect to an RDS PostgreSQL database in a secure private subnet."
+  },
+  {
+    "id": "test_2",
+    "provider": "aws",
+    "prompt": "Serverless backend architecture using API Gateway triggering a Lambda function. The Lambda function reads and writes data to a DynamoDB table and pushes events to an SQS queue."
+  },
+  {
+    "id": "test_3",
+    "provider": "azure",
+    "prompt": "A modern web app in Azure. Traffic comes through Azure Front Door to an App Service. The App Service stores files in Azure Blob Storage and data in Azure SQL Database."
+  },
+  {
+    "id": "test_4",
+    "provider": "gcp",
+    "prompt": "Data analytics pipeline in GCP. Cloud Storage receives raw data, triggers a Cloud Function which loads data into BigQuery. Looker is used for visualization."
+  },
+  {
+    "id": "test_5",
+    "provider": "aws",
+    "prompt": "Microservices architecture on EKS. An Application Load Balancer routes to Kubernetes worker nodes. The microservices use ElastiCache for Redis as a caching layer and RDS for persistence."
+  },
+  {
+    "id": "test_6",
+    "provider": "aws",
+    "prompt": "Machine learning workflow: Data stored in S3 is processed by Amazon SageMaker for model training. The trained model is deployed to an endpoint and queried via API Gateway."
+  },
+  {
+    "id": "test_7",
+    "provider": "azure",
+    "prompt": "Event-driven architecture on Azure. Event Grid receives events from IoT Hub and triggers an Azure Function, which processes the data and sends messages to Azure Service Bus."
+  },
+  {
+    "id": "test_8",
+    "provider": "gcp",
+    "prompt": "Global multi-region deployment. Global HTTP(S) Load Balancer routes traffic to Compute Engine instance groups in us-central1 and europe-west1. Both connect to a global Cloud Spanner database."
+  },
+  {
+    "id": "test_9",
+    "provider": "aws",
+    "prompt": "Content delivery architecture using Route 53 pointing to a CloudFront distribution. CloudFront caches static assets from an S3 bucket and dynamic content from an ALB connected to ECS Fargate containers."
+  },
+  {
+    "id": "test_10",
+    "provider": "aws",
+    "prompt": "Big data processing. Kinesis Data Streams ingests streaming data, processed by Kinesis Data Analytics, and stored in an S3 Data Lake. Athena is used to query the lake."
+  }
+]
